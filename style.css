@@ -1,0 +1,69 @@
+body{
+background-color: beige;
+color :black
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ff1c1c, #b30000);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenedor principal de la Pokedex */
+.pokedex {
+  background: #f2f2f2;
+  border: 6px solid #222;
+  border-radius: 20px;
+  width: 280px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.pokedex:hover {
+  transform: scale(1.03);
+}
+
+/* Nombre del Pokémon */
+.pokedex h2 {
+  text-transform: capitalize;
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #222;
+  background: #ffcb05;
+  padding: 5px;
+  border-radius: 10px;
+  border: 2px solid #3b4cca;
+}
+
+/* Imagen del Pokémon */
+.pokedex img {
+  width: 120px;
+  height: 120px;
+  image-rendering: pixelated;
+  margin: 10px 0;
+  background: white;
+  border-radius: 50%;
+  border: 3px solid #3b4cca;
+  padding: 10px;
+}
+
+/* Información */
+.pokedex p {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #333;
+  background: #fff;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+
+
+
